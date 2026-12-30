@@ -6,7 +6,7 @@
 
 <p>
   <a href="https://github.com/ZzzHe2333/bilipdj/releases"><img alt="Release" src="https://img.shields.io/github/v/release/ZzzHe2333/bilipdj?style=flat-square&color=6366f1"></a>
-  <a href="https://github.com/ZzzHe2333/bilipdj/blob/main/LICENSE"><img alt="License" src="https://img.shields.io/github/license/ZzzHe2333/bilipdj?style=flat-square"></a>
+  <a href="https://github.com/ZzzHe2333/bilipdj/blob/now/LICENSE"><img alt="License" src="https://img.shields.io/github/license/ZzzHe2333/bilipdj?style=flat-square"></a>
   <a href="https://github.com/ZzzHe2333/bilipdj/stargazers"><img alt="Stars" src="https://img.shields.io/github/stars/ZzzHe2333/bilipdj?style=flat-square&color=yellow"></a>
   <a href="https://github.com/ZzzHe2333/bilipdj/issues"><img alt="Issues" src="https://img.shields.io/github/issues/ZzzHe2333/bilipdj?style=flat-square"></a>
   <a href="https://github.com/ZzzHe2333/bilipdj/actions/workflows/quality.yml"><img alt="CI" src="https://github.com/ZzzHe2333/bilipdj/actions/workflows/quality.yml/badge.svg"></a>
@@ -40,6 +40,8 @@ Server 是唯一业务状态源，Windows 客户端、Web 控制台、OBS 展示
 |---|---|---|---|
 | 🖥️ Tk Windows 便携版 | [下载最新正式版（选择 Windows Tk Portable）](https://github.com/ZzzHe2333/bilipdj/releases/latest) | 解压后双击 `main.exe` | 普通 Windows 用户请选择这个包 |
 | 🌐 Web 便携版 | [下载最新正式版（选择 Web Portable）](https://github.com/ZzzHe2333/bilipdj/releases/latest) | 解压后双击 `BiliPDJ-Web.exe` | 启动内置后端服务器，就绪后自动打开 Web 控制台 |
+
+**版本说明：** `VERSION` 表示当前源码版本，不等于已发布的安装包版本。仓库根目录的 `update-manifest.json` 目前保留历史 v3.0.2 发行包及其真实 SHA-256，不能作为最新发行版依据；只有完成对应版本的打包、发布和哈希校验后，才能同步更新该清单。用户请以 GitHub Releases 的正式发行页为准。
 
 **始终从 [latest 正式发行页](https://github.com/ZzzHe2333/bilipdj/releases/latest) 下载**，不要使用历史版 ZIP 链接。下载时根据发行资产名称选择 `Windows-Tk-Portable-x64.zip` 或 `Web-Portable-x64.zip`。
 
